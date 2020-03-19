@@ -63,10 +63,10 @@ Bu karaktere basıp modumuza girdikten sonra artık şu komutları çalıştıra
   - "wq" ifadesi kaydedip ardından editörden çıkış yapar.
   - "q!" ifadesi metni kaydetmeden çıkar.
   - "e!" ifadesi; metni, giriş yaptığımız ilk haline geri döndürür. Tabi ki bunun uygulanabilmesi için dosyanın "w" ile kaydedilmemiş olması gerekir.
-  - "sh" ifadesi editör içindeyken terminal ekranı açar. Yaptmak istediğiniz işleri terminalde gerçekleştirip, terminale "exit" yazarak editöre geri dönebilirsiniz.
+  - "sh" ifadesi editör içindeyken terminal ekranı açar. Yapmak istediğiniz işleri terminalde gerçekleştirip, terminale "exit" yazarak editöre geri dönebilirsiniz.
   - "r !komut" ifadesi ile çıktısı olan bir komutun çıktısını içinde bulunduğunuz metin belgesinin sonuna dahil edebilirsiniz.
      Örneğin ":r !ls" ile bulunduğunuz dizindeki dosyaların listesini belgenize yazabilirsiniz.
-  - "r ornek.txt" ifadesi ile bulunduğumuz dosyayı "ornek.txt" adı ile başka bir dosya oalrak kaydeder. Windows işletim sistemindeki 'Farklı Kaydet' özelliği gibi.
+  - "r ornek.txt" ifadesi ile bulunduğumuz dosyayı "ornek.txt" adı ile başka bir dosya olarak kaydeder. Windows işletim sistemindeki 'Farklı Kaydet' özelliği gibi.
   - "/aranacak" ifadesi ile metin içinde arama yapabilirsiniz. "/" karakterinden sonra aramak istediğiniz ifadeyi yazıyorsunuz.
   - "?aranacak" ifadesi ile metin içinde tersten arama yapabilirsiniz. Aşağıdan yukarıya doğru arar.
   
