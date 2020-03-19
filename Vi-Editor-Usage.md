@@ -9,9 +9,11 @@ Terminal Ekranı üzerinden bir dosyayı bu editör ile açmak için "vi metin.t
 Vi editörün üç modu bulunmaktadır. 
 
 Modlar şöyle:
+
   -Yazı giriş modu
   -Komut giriş modu
-  -Kısayol modu ( Bunu kendim adlnadırdım.)
+  -Kısayol modu ( Bunu kendim adlandırdım.)
+
 Modlar arasında bazı tuşlar ile geçiş yapılabiliyor.
 Yazı giriş için "a/A" veya "I/i", komut giriş modu için ":", kısayol modu için ise "ESC" tuşu kullanılmaktadır.
 Ancak bu tuşlar editör ilk açıldığındaki ana göre yazılmıştır. Yani siz, yazı giriş modundayken önce "ESC"ye ardından ":" ye basarsanız komut moduna erişebilirsiniz.
