@@ -1,8 +1,10 @@
                Vi Editör Ne midir?
   Vi editör, oldukça yetenekli bir Linux metin düzenleme aracıdır.
 Vi editör, Windows'taki klasik editörlere alışanlar için biraz farklı gelebilir fakat diğer editörlere göre olan yeteneklerini gördükçe çok seveceksiniz.
+
 Ben ilk kez bu editör ile tanıştığımda, kullanamayınca aylarca bir daha kullanmamıştım. Daha sonra, içindeki cevheri keşfedince kullanmaya başladım
   Artık başlayalım.
+
 Terminal Ekranı üzerinden bir dosyayı bu editör ile açmak için "vi metin.txt" yazmamız yeterlidir.
 Vi editörün üç modu bulunmaktadır. Modlar şöyle:
   -Yazı giriş modu
