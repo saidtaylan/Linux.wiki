@@ -2,11 +2,13 @@
   Vi editör, oldukça yetenekli bir Linux metin düzenleme aracıdır.
 Vi editör, Windows'taki klasik editörlere alışanlar için biraz farklı gelebilir fakat diğer editörlere göre olan yeteneklerini gördükçe çok seveceksiniz.
 
-Ben ilk kez bu editör ile tanıştığımda, kullanamayınca aylarca bir daha kullanmamıştım. Daha sonra, içindeki cevheri keşfedince kullanmaya başladım
-  Artık başlayalım.
+Ben ilk kez bu editör ile tanıştığımda, kullanamayınca aylarca bir daha kullanmamıştım. Daha sonra, içindeki cevheri keşfedince kullanmaya başladım.
+Artık başlayalım.
 
 Terminal Ekranı üzerinden bir dosyayı bu editör ile açmak için "vi metin.txt" yazmamız yeterlidir.
-Vi editörün üç modu bulunmaktadır. Modlar şöyle:
+Vi editörün üç modu bulunmaktadır. 
+
+Modlar şöyle:
   -Yazı giriş modu
   -Komut giriş modu
   -Kısayol modu ( Bunu kendim adlnadırdım.)
@@ -18,6 +20,7 @@ Editör ilk açıldığında "ESC" modu aktif olduğu için böyle bir geçiş y
 
 Editöre girip yazı moduna geçtiğinizde normal bir text dosyasında yazı yazar gibi kullanıyorsunuz.
 Ancak kopyalama, kesme geri alma gibi işlemler(kısayollar) için kısayol moduna geçmeniz yani "ESC" tuşuna basmanız gerekiyor.
+
 En çok işinize yarayacak bazı kısayolları vereceğim. Kısayollardan sonra "ENTER" tuşuna basmamak gerekiyor.
   - "ZZ" ifadesi metni kaydedip hemen editörden çıkış yapar. 
   - "y" karakteri; üzerinde bulunduğu satırı kopyalar. Ve yapıştırmak istediğiniz satır üzerindeyken "y" karakterine basarsanız imlecin olduğu satıra yapıştırır.
