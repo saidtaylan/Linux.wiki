@@ -11,12 +11,15 @@ Vi editörün üç modu bulunmaktadır.
 Modlar şöyle:
 
   -Yazı giriş modu
+
   -Komut giriş modu
+
   -Kısayol modu ( Bunu kendim adlandırdım.)
 
 Modlar arasında bazı tuşlar ile geçiş yapılabiliyor.
 Yazı giriş için "a/A" veya "I/i", komut giriş modu için ":", kısayol modu için ise "ESC" tuşu kullanılmaktadır.
 Ancak bu tuşlar editör ilk açıldığındaki ana göre yazılmıştır. Yani siz, yazı giriş modundayken önce "ESC"ye ardından ":" ye basarsanız komut moduna erişebilirsiniz.
+
 Editör ilk açıldığında "ESC" modu aktif olduğu için böyle bir geçiş yapılmaktadır.
 Şimdi kafanız karışmış olabilir. Ancak kullandıkça ve ileride örneklerle daha iyi anlayacaksınız.
 
@@ -48,6 +51,7 @@ En çok işinize yarayacak bazı kısayolları vereceğim. Kısayollardan sonra 
   - "G" ifadesi ile imleç dosyanın sonuna gider
 
 Benim önemli gördüğüm kısayollar bunlar. Bunlardan daha bir bu kadar daha var. Ancak günlük hayatınızda kullanacağınızı düşünmediğim için bu kadar yazdım.
+
 Eğer derseniz ki; "Neden bir sayfa kaydırma, yarım sayfa kaydırma, kopyalama gibi kısayollara gerek duyayım. Zaten mouse ile daha kolay yapabiliyorum?"
   Cevap olarak derim ki:
   Eğer Linux'u sadece kendi bilgisayarınızda kullanacaksanız ihtiyacınız yok. Ancak uzak bir sunucuya bağlanırsanız ya da farenizi kullanamadığınız bir ortama denk gelirseniz bunları kullanmak zorunda kalacaksınız.
