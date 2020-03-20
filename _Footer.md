@@ -1,1 +1,1 @@
-You can reach Linux Brief Tutorials from Pages where right-side
+You can reach Linux Brief Tutorials from Pages where right-sidebar
