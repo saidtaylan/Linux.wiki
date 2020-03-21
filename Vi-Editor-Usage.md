@@ -27,6 +27,7 @@ Editöre girip yazı moduna geçtiğinizde normal bir text dosyasında yazı yaz
 Ancak kopyalama, kesme geri alma gibi işlemler(kısayollar) için kısayol moduna geçmeniz yani "ESC" tuşuna basmanız gerekiyor.
 
 En çok işinize yarayacak bazı kısayolları vereceğim. Kısayollardan sonra "ENTER" tuşuna basmamak gerekiyor.
+
     - "ZZ" ifadesi metni kaydedip hemen editörden çıkış yapar. 
     - "y" karakteri; üzerinde bulunduğu satırı kopyalar. Ve yapıştırmak istediğiniz satır üzerindeyken "y" karakterine basarsanız imlecin olduğu satıra yapıştırır.
     - "U/u" karakteri bir adım geri alır. CTRL+Z tuşunun işlevini görür.  
