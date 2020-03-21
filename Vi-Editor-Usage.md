@@ -10,11 +10,11 @@ Vi editörün üç modu bulunmaktadır.
 
 Modlar şöyle:
 
-  -Yazı giriş modu
+    -Yazı giriş modu
 
-  -Komut giriş modu
+    -Komut giriş modu
 
-  -Kısayol modu ( Bunu kendim adlandırdım.)
+    -Kısayol modu ( Bunu kendim adlandırdım.)
 
 Modlar arasında bazı tuşlar ile geçiş yapılabiliyor.
 Yazı giriş için "a/A" veya "I/i", komut giriş modu için ":", kısayol modu için ise "ESC" tuşu kullanılmaktadır.
