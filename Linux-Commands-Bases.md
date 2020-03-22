@@ -28,14 +28,18 @@ Başlamadan önce birkaç terimi açıklamakta fayda var.
     Bu komut "Ubuntu" da bu isimle kullanılsa da RedHat dağıtımlarında "dnf" oalrak ve başka dağıtımlarda başka isimlerle geçmektedir. Ama hepsi aynı işlevi görür.
 
     - "chmod 777 yetki_gereken_dosya": Eğer herhangi bir "Yetki Yetersiz" hatası ile karşılaşırsanız, açmaya çalıştığınız dosyaya yetki verin.
-    Dediğim gibi yetkilendirmeyi ileriki safahalarda göreceğiz. Bu komutun "777" ibaresi ile birlikte kullanılması biraz tehlikelidir. Ancak Linux'a yeni başladıysanız bunu kullanmak zorundasınız.
+    Dediğim gibi yetkilendirmeyi ileriki safahalarda göreceğiz. Bu komutun "777" ibaresi ile birlikte kullanılması biraz tehlikelidir. 
+    Ancak Linux'a yeni başladıysanız bunu kullanmak zorundasınız.
 
     - "mkdir yeni_klasör": Yeni klasör oluşturmaya yarar. Yetki gerektiren bir işlemdir.İngilizce "Make Directory" kalıbından gelir.
 
     - "rmdir silinecek_klasör": Klasör silmeye yarar. Yetki gerektiren bir işlemdir İngilizce "Remove Directory" kalıbından gelir.
 
-    - "touch yeni.txt": Klasör hariç dosyalar oluşturmaya yarar. Sadece metin belgesi için değildir. "html,c,py,js..." uzantılı dosyalar oluşturabilirsiniz.
+    - "touch yeni.txt": Klasör hariç dosyalar oluşturmaya yarar. Sadece metin belgesi için değildir. "html,c,py,js..." uzantılı dosyalar da oluşturabilirsiniz.
 
-    - 
+    - "grep aranacak_text nerede_aranacak": Bu komut ile belli bir karakter topluluğunun bir metin içinde aramasını gerçekleştirebilirsiniz.
+    Windows veya başka metin editörlerinden "CTRL+F" komutu ile benzer işlevi görür.Ancak bu komut çok daha maharetlidir. Şuanlık sadece bu kadar bilmeniz yeterli.
+    Bu komut için ayrıca bir yazı yazacağım. Çünkü işinize çok yarayacağından eminim.
+    
       
     
