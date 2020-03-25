@@ -31,13 +31,13 @@ Başlamadan önce bir şeyi açıklamakta fayda var.
     Dediğim gibi yetkilendirmeyi ileriki safahalarda göreceğiz. Bu komutun "777" ibaresi ile birlikte kullanılması biraz tehlikelidir. 
     Ancak Linux'a yeni başladıysanız bunu kullanmak zorundasınız.
 
-    - "mkdir yeni_klasör": Yeni klasör oluşturmaya yarar. Yetki gerektiren bir işlemdir.İngilizce "Make Directory" kalıbından gelir.
+* "mkdir yeni_klasör": Yeni klasör oluşturmaya yarar. Yetki gerektiren bir işlemdir.İngilizce "Make Directory" kalıbından gelir.
 
-    - "rmdir silinecek_klasör": Klasör silmeye yarar. Yetki gerektiren bir işlemdir İngilizce "Remove Directory" kalıbından gelir.
+* "rmdir silinecek_klasör": Klasör silmeye yarar. Yetki gerektiren bir işlemdir İngilizce "Remove Directory" kalıbından gelir.
 
-    - "touch yeni.txt": Klasör hariç dosyalar oluşturmaya yarar. Sadece metin belgesi için değildir. "html,c,py,js..." uzantılı dosyalar da oluşturabilirsiniz.
+* "touch yeni.txt": Klasör hariç dosyalar oluşturmaya yarar. Sadece metin belgesi için değildir. "html,c,py,js..." uzantılı dosyalar da oluşturabilirsiniz.
 
-    - "grep aranacak_text nerede_aranacak": Bu komut ile belli bir karakter topluluğunun bir metin içinde aramasını gerçekleştirebilirsiniz.
+* "grep aranacak_text nerede_aranacak": Bu komut ile belli bir karakter topluluğunun bir metin içinde aramasını gerçekleştirebilirsiniz.
     Windows veya başka metin editörlerinden "CTRL+F" komutu ile benzer işlevi görür.Ancak bu komut çok daha maharetlidir. Şuanlık sadece bu kadar bilmeniz yeterli.
     Bu komut için ayrıca bir yazı yazacağım. Çünkü işinize çok yarayacağından eminim.
     
