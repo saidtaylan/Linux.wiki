@@ -1,8 +1,9 @@
-Linux temellerini öğrendikten sonra öğrenilmesi gereken konuların başında "yetkilendirme" gelmektedir.
-    Bu konu bilinmeden Linux biliyorum denemez ki zaten bilgisayar kullanımı sırasında bunu bilmeniz gerekmektedir.
+## YETKİ VE YETKİLENDİRME NEDİR?
 
-  ## >   YETKİ VE YETKİLENDİRME NEDİR?
-***asd
+***
 
-    
-
+İşletim sistemi bilgisayarınıza kurulduğu ilk andan itibaren bir kullanıcı tanımlanmak zorundadır. Ve bu kullanıcı sistemin yöneticisi konumundadır.
+> Dosyalara üç tür erişim hakkı vardır:
+* Okuma: Dosya içeriğini sadece görüntüleyebilir, herhangi bir değişiklikte bulunamaz.
+* Yazma: Dosya üzerinde değişiklik yapma iznidir.
+* Çalıştırma: Dosyayı çalıştırabilir.
