@@ -4,21 +4,22 @@ Benim de temel komutlarla ilk tanışmam o kanal vasıtasıyla olmuştu. Ancak e
 
 Birçok kişi Linux temel komutlarını farklı önem sırası içinde veriyor ve ben de böyle yapacağım. Bu komutları bilenler, bu sıraya şaşırabilir ama bana en uygun bu şekil geldi.
 
-Başlamadan önce birkaç terimi açıklamakta fayda var.
-    1- Dizin: "İşletim sistemlerinde klasör yapıları" şeklinde bir tanım yapılabilir.Aralarında mantıksal birer ilişki bulunan dosyaların aynı yapıda toplanmasına klasör(dizin) denebilir. Bu klasörler arasında geçiş yapılabilir.
-Öyleyse başlayalım.Komutarımız sırasıyla şöyle:
+Başlamadan önce bir şeyi açıklamakta fayda var.
+> Dizin: "İşletim sistemlerinde klasör yapıları" şeklinde bir tanım yapılabilir.Aralarında mantıksal birer ilişki bulunan dosyaların aynı yapıda toplanmasına klasör(dizin) denebilir. Bu klasörler arasında geçiş yapılabilir.
+
+> Öyleyse başlayalım.Komutarımız sırasıyla şöyle:
     
-    - cd /yeni/dizin: dizin değiştirir. İngilizce "Change Directory" kalıbından gelir.
+    * cd /yeni/dizin: dizin değiştirir. İngilizce "Change Directory" kalıbından gelir.
     Klasörler "/" karakteri ile ayrılır. Bir alt klasör gitmek için örneğin;
     iki satır aşağıda gösterdiğim "." karakterini kullanarak "./alt_dizin" şeklinde bir geçiş yapabilirsiniz.
 
-    - ".." ifadesi bir önceki dizine gitmemizi sağlar. Genelde "cd" komutu ile kullanılır.
+    * ".." ifadesi bir önceki dizine gitmemizi sağlar. Genelde "cd" komutu ile kullanılır.
 
-    - "." ifadesi içinde bulunduğumuz dizini ifade eder. Genelde "cd" komutu ile birlikte kullanılır.
+    * "." ifadesi içinde bulunduğumuz dizini ifade eder. Genelde "cd" komutu ile birlikte kullanılır.
 
-    - "ls" komutu bulunduğunuz dizin içindeki dosya ve dizileri listeler.
+    * "ls" komutu bulunduğunuz dizin içindeki dosya ve dizileri listeler.
 
-    - "sudo" ifadesi ingilizce olarak "Super User" kalıbından gelir. Sistemde yetki gerekiren işlemler için bu komuta ihtiyaç duyarsınız.
+    * "sudo" ifadesi ingilizce olarak "Super User" kalıbından gelir. Sistemde yetki gerekiren işlemler için bu komuta ihtiyaç duyarsınız.
     Bu komutu yazdığınızda yetki gerektiren işlemler için sizden bir süre şifre istemeyecektir
     Ancak bir süre sonra yetki gereken işlemler için "sudo" komutunu, komutlarınızın başına yazmalısınız.
     İleriki safhalarda yetkinin ne anlama geldiğini göreceğiz. Dediğim gibi; şuan sadece bilgisayarınızı kullanabilecek kadar temel gidiyoruz.
